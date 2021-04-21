@@ -1,4 +1,11 @@
-## Concept 💡
+## Understanding 💡
+* [Javascript](https://github.com/cmda-bt/pt-course-20-21/wiki/concept)
+* [Node.js](https://github.com/cmda-bt/pt-course-20-21/wiki/story)
+* [Express.js](https://github.com/cmda-bt/pt-course-20-21/wiki/requirements)
+* [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
+* [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
+
+## Theorie 💡
 * [Ideas & Concept](https://github.com/cmda-bt/pt-course-20-21/wiki/concept)
 * [Job Stories](https://github.com/cmda-bt/pt-course-20-21/wiki/story)
 * [Requirements](https://github.com/cmda-bt/pt-course-20-21/wiki/requirements)
