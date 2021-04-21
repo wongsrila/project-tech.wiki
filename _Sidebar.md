@@ -1,8 +1,7 @@
 ## Understanding 💡
+* [terminal](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
 * [Javascript](https://github.com/wongsrila/project-tech/wiki/Javascript)
 * [Node.js](https://github.com/wongsrila/project-tech/wiki/Node.js)
-* [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
-* [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
 
 ## Theorie 💡
 * [Ideas & Concept](https://github.com/cmda-bt/pt-course-20-21/wiki/concept)
