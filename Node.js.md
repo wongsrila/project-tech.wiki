@@ -12,10 +12,8 @@ Op de [officiële website](https://nodejs.org/en/) van Node.js kan je het pakket
 #### Makkelijk te leren
 Javascript is redelijk makkelijk te leren. Die Javascript al kennen geeft een ontwikkelaar een goede start met Node.js. Natuurlijk moet je de principes van de backend-ontwikkeling kennen, maar de kennis van Javascript zal het een stuk makkelijker maken.
 
-#### Makkelijk te leren
+#### Grote community
+Omdat Node.js een open-source platform is, moedigt ondersteuning en bijdragen aan die gericht zijn op de verbetering van het platform. Daarom weet je zeker dat het platform altijd verbeterd zal worden door de community en ook door zal groeien met veel support.
 
+#### Geweldige eco-systeem
 
-
-
-
-Node.js is handig als je al javascript kent en kan gebruiken. Hierdoor hoef je geen nieuwe talen te leren zoals PHP etc. 
