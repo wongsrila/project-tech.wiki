@@ -10,6 +10,9 @@ Op de [officiële website](https://nodejs.org/en/) van Node.js kan je het pakket
 
 ### Waarom Node.js?
 #### Makkelijk te leren
+Javascript is redelijk makkelijk te leren. Die Javascript al kennen geeft een ontwikkelaar een goede start met Node.js. Natuurlijk moet je de principes van de backend-ontwikkeling kennen, maar de kennis van Javascript zal het een stuk makkelijker maken.
+
+#### Makkelijk te leren
 
 
 
