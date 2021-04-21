@@ -5,7 +5,7 @@
 * [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
 * [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
 
-## Configuration
+## Configuration ⚙️
 * [Version Control](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
 * [Text Editor](https://github.com/cmda-bt/pt-course-20-21/wiki/editor)
 * [Command Line](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
