@@ -7,3 +7,12 @@ Node.js bevat een bibliotheek van diverse JavaScript-modules, die met een eenvou
 
 ### Node.js installeren
 Op de [officiële website](https://nodejs.org/en/) van Node.js kan je het pakket downloaden. Daar wordt ook verder uitgelegd hoe je dit kan doen. Je download een installer die je door moet lopen. Allemaal vanzelf sprekend. Als de installatie voltooid is heb je nu officieel Node.js.
+
+### Waarom Node.js?
+* Makkelijk te leren
+
+
+
+
+
+Node.js is handig als je al javascript kent en kan gebruiken. Hierdoor hoef je geen nieuwe talen te leren zoals PHP etc. 
