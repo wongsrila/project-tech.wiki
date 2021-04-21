@@ -1,4 +1,4 @@
-## Concept
+## Concept 💡
 * [Ideas & Concept](https://github.com/cmda-bt/pt-course-20-21/wiki/concept)
 * [Job Stories](https://github.com/cmda-bt/pt-course-20-21/wiki/story)
 * [Requirements](https://github.com/cmda-bt/pt-course-20-21/wiki/requirements)
