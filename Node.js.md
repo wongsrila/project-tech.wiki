@@ -6,4 +6,4 @@ Het cross-platform softwareproject werd gelanceerd in 2009 door Ryan Dahl en is 
 Node.js bevat een bibliotheek van diverse JavaScript-modules, die met een eenvoudige functie kunnen worden geladen en beschikbaar zijn als kant-en-klare bouwstenen voor de ontwikkeling van webtoepassingen. Een voorbeeld hiervan is de HTTP-module, waarmee je met één enkele functie een rudimentaire webserver kunt maken. Bovendien kun je met de geïntegreerde pakketmanager npm (Node Package Manager) extra modules installeren.
 
 ### Node.js installeren
-Op de [officiële website](https://nodejs.org/en/) van Node.js kan je het pakket downloaden
+Op de [officiële website](https://nodejs.org/en/) van Node.js kan je het pakket downloaden. Daar wordt ook verder uitgelegd hoe je dit kan doen. Je download een installer die je door moet lopen. Allemaal vanzelf sprekend. Als de installatie voltooid is heb je nu officieel Node.js.
