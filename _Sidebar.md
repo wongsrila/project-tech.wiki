@@ -1,6 +1,6 @@
 ## Understanding 💡
 * [Javascript](https://github.com/wongsrila/project-tech/wiki/Javascript)
-* [Node.js](https://github.com/cmda-bt/pt-course-20-21/wiki/story)
+* [Node.js](https://github.com/wongsrila/project-tech/wiki/Node.js)
 * [Express.js](https://github.com/cmda-bt/pt-course-20-21/wiki/requirements)
 * [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
 * [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
